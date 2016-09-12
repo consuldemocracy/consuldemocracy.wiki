@@ -1,1 +1,1 @@
-Welcome to the consul wiki!
+Welcome to the consul deployment wiki!
