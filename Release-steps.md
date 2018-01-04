@@ -1,30 +1,34 @@
-1. Update Changelog file:
-  - Add `## [0.12.0](https://github.com/consul/consul/compare/v0.11...v0.12) - 2018-01-03` bellow `## [Unreleased]...` line (with correct version numbers & date)
-  - Add pristine sections to Unreleased:
-  ```
-	### Added
-	### Changed
-	### Deprecated
-	### Removed
-	### Fixed
-	### Security
-  ```
-  - Update version number at Unreleased header link`(https://github.com/consul/consul/compare/v0.12...consul:master)`
+To make a new release (**v0.12** for example...)
+
+1. Update [Changelog](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
+   1. Update the version number in the link of the **Unreleased** header `## [Unreleased](https://github.com/consul/consul/compare/v0.12...consul:master)`
+   2. Create a header for the new version just bellow the **Unreleased** header like:
+      `## [0.12.0](https://github.com/consul/consul/compare/v0.11...v0.12) - 2018-01-03` (with correct version numbers & date)
+   3. Add pristine sections under the **Unreleased** header
+     ```
+    	### Added
+    	### Changed
+    	### Deprecated
+    	### Removed
+    	### Fixed
+    	### Security
+     ```
 
 2. Update version number at installation controller https://github.com/consul/consul/blob/master/app/controllers/installation_controller.rb#L15
 
-3. Commit changes on both files with "Release vX.XX"
+3. Commit changes on both files with "Release v0.12"
 
-4. Copy Changelog section to Release draft, and type some introductory text.
+4. Copy content from release section of the [Changelog](https://github.com/consul/consul/blob/master/CHANGELOG.md) to create [a new Release draft](https://github.com/consul/consul/releases/new), and write some introductory text.
 
-5. Check every mentioned PR just in case we missed mentioning some important rake task, deprecation, etc..
+5. Check every mentioned PR in the changelog, just in case we missed mentioning some important rake task, deprecation, etc..
 
 6. Ask for a Draft review from a second person
 
 7. Publish release 🎉!!
 
 8. Announce at:
+  - Gitter
   - Slack
   - Twitter
   - Community
-  - ?
+  - ???
