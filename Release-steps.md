@@ -18,7 +18,9 @@ To make a new release (**v0.12** for example...)
       [Unreleased]: https://github.com/consul/consul/compare/v0.12...consul:master
     ```
     and adding a new line bellow it:
-    `[0.12.0]: https://github.com/consul/consul/compare/v0.11...v0.12`
+    ```
+	[0.12.0]: https://github.com/consul/consul/compare/v0.11...v0.12`
+    ```
 
 2. Update version number at installation controller https://github.com/consul/consul/blob/master/app/controllers/installation_controller.rb#L15
 
