@@ -1,6 +1,6 @@
 To make a new release (**v0.12** for example...)
 
-1. Update [Changelog](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
+1. Update [CHANGELOG.md](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
    1. Update the version number in the link of the **Unreleased** header `## [Unreleased](https://github.com/consul/consul/compare/v0.12...consul:master)`
    2. Create a header for the new version just bellow the **Unreleased** header like:
       `## [0.12.0](https://github.com/consul/consul/compare/v0.11...v0.12) - 2018-01-03` (with correct version numbers & date)
@@ -13,6 +13,12 @@ To make a new release (**v0.12** for example...)
     	### Fixed
     	### Security
      ```
+   4. At the bottom of the file update the versions list by changing the latest version number at:
+   	```
+      [Unreleased]: https://github.com/consul/consul/compare/v0.12...consul:master
+    ```
+    and adding a new line bellow it:
+    `[0.12.0]: https://github.com/consul/consul/compare/v0.11...v0.12`
 
 2. Update version number at installation controller https://github.com/consul/consul/blob/master/app/controllers/installation_controller.rb#L15
 
