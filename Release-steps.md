@@ -1,3 +1,9 @@
+Before you go into creating the release, check:
+- You've merged the current PR from Crowdin to add all translated new strings (if exists) and also spanish translations are completed.
+- You've merged all PR's that where planned for the milestone
+- You've updated the Unreleased section of the Changelog with all merged PR's
+- You've carefully reviewed all merged PR's in case some deprecation warnings or rake tasks to be run are missing in the release notes.
+
 To make a new release (**v0.12** for example...)
 
 1. Update [CHANGELOG.md](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
