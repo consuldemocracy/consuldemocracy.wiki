@@ -56,5 +56,3 @@ Just in case we missed mentioning some important rake task, deprecation, etc..
 ## 9. Create a new milestone 
 v0.13 in this case, with the issues & PR's to be included on that release, and plan to complete it for no longer than 1 month later. (like https://github.com/consul/consul/milestone/6)
 
-## 10. Create an issue for next (0.13) release
-Announce it to gather input from community about what should go in. (like https://github.com/consul/consul/issues/2232)
