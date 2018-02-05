@@ -1,6 +1,6 @@
 Before you go into creating the release, check:
 - You've merged the current PR from Crowdin to add all translated new strings (if exists). Check https://github.com/consul/consul/wiki/Crowdin-maintenance for more info about managing the current issues with Crowdin.
-- You've merged the PR's that close all planned issues for the release milestone. If not... move issues to next release milestone.
+- You've merged the PR's that close all planned issues for the release milestone.
 - You've updated the Unreleased section of the Changelog with all merged PR's.
 - You've carefully reviewed all merged PR's in case some deprecation warnings or rake tasks to be run are missing in the release notes.
 
@@ -32,7 +32,7 @@ To make a new release (**v0.12** for example...)
 
 3. Commit changes on both files with "Release v0.12"
 
-4. Copy content from release section of the [Changelog](https://github.com/consul/consul/blob/master/CHANGELOG.md) to create [a new Release draft](https://github.com/consul/consul/releases/new), and write some introductory text.
+4. Go [create a new Release draft] with [the template](https://github.com/consul/consul/wiki/Release-Template/_edit), and fill some introductory text about important release details.
 
 5. Check every mentioned PR in the changelog, just in case we missed mentioning some important rake task, deprecation, etc..
 
