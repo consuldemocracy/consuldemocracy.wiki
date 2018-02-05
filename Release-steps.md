@@ -1,3 +1,5 @@
+⚠️ **If you're creating a patch release go for [Patch release steps](https://github.com/consul/consul/wiki/Patch-release-steps) guide** 
+
 Before you go into creating the release, check:
 - You've merged the current PR from Crowdin to add all translated new strings (if exists). Check https://github.com/consul/consul/wiki/Crowdin-maintenance for more info about managing the current issues with Crowdin.
 - You've merged the PR's that close all planned issues for the release milestone.
