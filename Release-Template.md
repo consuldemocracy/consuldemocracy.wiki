@@ -1,4 +1,3 @@
-```
 In CONSUL we are trying to stick to a release every month! So here is **NEW_RELEASE_NUMBER** release with:
 
 - ⚙️  **COMMENT_A_IMPORTANT_FEATURE_THAT_GOT_IMPROVED**
@@ -21,4 +20,3 @@ git merge **NEW_RELEASE_NUMBER**
 ## Release changelog
 
 **PASTE_HERE_UNRELEASED_SECTION_FROM_CHANGELOG**
-```
