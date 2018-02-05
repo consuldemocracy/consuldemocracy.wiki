@@ -1,7 +1,7 @@
 Before you go into creating the release, check:
 - You've merged the current PR from Crowdin to add all translated new strings (if exists). Check https://github.com/consul/consul/wiki/Crowdin-maintenance for more info about managing the current issues with Crowdin.
-- You've merged all PR's that where planned for the release milestone
-- You've updated the Unreleased section of the Changelog with all merged PR's
+- You've merged the PR's that close all planned issues for the release milestone. If not... move issues to next release milestone.
+- You've updated the Unreleased section of the Changelog with all merged PR's.
 - You've carefully reviewed all merged PR's in case some deprecation warnings or rake tasks to be run are missing in the release notes.
 
 To make a new release (**v0.12** for example...)
