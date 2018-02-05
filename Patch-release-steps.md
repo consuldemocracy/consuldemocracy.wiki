@@ -9,6 +9,23 @@ git checkout tags/v0.11 -b v0.11.1
 git cherry-pick ******COMMIT_HASH*******
 ```
 
-## 3. Create a release on that branch
+## 3. Push branch and review diff
+```bash
+git push
+```
+And open https://github.com/consul/consul/compare/tags/v0.11...v0.11.1 to carefully review changes that will be published.
 
-## 4. Publish the release and make announcements
+## 4. Create release draft
+Create a [new release draft](https://github.com/consul/consul/releases/new) and select right branch, title and tag:
+![screen shot 2018-02-05 at 22 06 35](https://user-images.githubusercontent.com/983242/35828737-ed9e5e10-0ac0-11e8-8cb9-329636a74519.jpg)
+
+## 5. Ask for a Draft review from a second person
+
+## 6. Publish release 🎉!!
+
+## 7. Announce at:
+  - Gitter
+  - Slack
+  - Twitter
+  - Community
+  - ???
