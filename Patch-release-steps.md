@@ -7,6 +7,7 @@ git checkout tags/v0.11 -b v0.11.1
 ## 2. Cherrypick the commits that applies the hotfix/patch
 ```bash
 git cherry-pick ******COMMIT_HASH*******
+```
 
 ## 3. Create a release on that branch
 
