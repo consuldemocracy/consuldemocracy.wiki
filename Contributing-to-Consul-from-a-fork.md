@@ -8,12 +8,12 @@ git remote add upstream git@github.com:consul/consul.git
 ```
 
 ### B. Have a branch called "upstream" that mirrors consul#master
-Just fetch the remote and track consul#master branch but with `upstream` name to avoid conflicts with your own `master` branch:
+Create a branch on your repo with the content of `consul#master` branch, using `upstream` for its name to avoid conflicts with your own `master` branch:
 ```bash
 git fetch upstream
 git branch --track upstream upstream/master
 ```
-If you already had the `upstream` branch created mirroring consul#master just update it with:
+If you already had that `upstream` branch created mirroring consul#master, just update it with:
 ```bash
 git fetch upstream
 git rebase upstream/master
@@ -23,7 +23,7 @@ git rebase upstream/master
 ## 1. You've an existing feature on your codebase
 This is the most delicate scenario, as the feature you've may be a bit coupled with any other custom features and hard to be "extracted"
 
-1. Start a feature branch from [your `upstream` branch](https://github.com/consul/consul/wiki/Contributing-to-Consul-from-a-fork#b-have-a-branch-called-upstream-that-mirrors-consulmaster) and cherry-pick commits on it, or just manually make the changes that complete the feature you want to contribute to consul. This way you'll guarantee that in a diff between your branch and consul#master only the relevant changes will be includd.
+1. Start a feature branch from [your `upstream` branch](#b-have-a-branch-called-upstream-that-mirrors-consulmaster) and cherry-pick commits on it, or just manually make the changes that complete the feature you want to contribute to consul. This way you'll guarantee that in a diff between your branch and consul#master only the relevant changes will be includd.
 
 2. Once you've complete the work you can open a PR against consul#master.
 
