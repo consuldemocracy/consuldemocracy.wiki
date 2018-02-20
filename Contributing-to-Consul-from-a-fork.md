@@ -1,13 +1,13 @@
 If you have a fork actively used on production there are many scenarios for you to contribute back to consul:
 
 # Prerequisites:
-### Add consul as remote
+### A. Add consul as remote
 In case you don't have consul as a remote on your repo, just add it with:
 ```bash
 git remote add upstream git@github.com:consul/consul.git
 ```
 
-### Have a branch called "upstream" that mirrors consul#master
+### B. Have a branch called "upstream" that mirrors consul#master
 Just fetch the remote and track consul#master branch but with `upstream` name to avoid conflicts with your own `master` branch:
 ```bash
 git fetch upstream
