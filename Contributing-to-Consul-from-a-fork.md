@@ -32,7 +32,7 @@ This is the best scenario and perfect opportunity to make a contribution, but th
 
 1. Check if there's an [open issue](https://github.com/consul/consul/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc) about the same topic and comment on it if so. If there isn't, [create one](https://github.com/consul/consul/issues/new) explaining all the requirements and background for the feature, maybe we've that planned already or can give you some input about how we would implement that or accommodate the feature in the codebase. *This step is optional, but recommended*
 
-2. Start a feature branch from [your `upstream` branch](https://github.com/consul/consul/wiki/Contributing-to-Consul-from-a-fork#b-have-a-branch-called-upstream-that-mirrors-consulmaster) and work on top of it completing your feature.
+2. Start a feature branch from [your `upstream` branch](#b-have-a-branch-called-upstream-that-mirrors-consulmaster) and work on top of it completing your feature.
 
 3. On this point you can merge your feature branch on to your own master branch and check your feature on your pre-production and production environments, to be 100% sure it works for your needs... just in case it needs some extra fine tuning changes.
 
