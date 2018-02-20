@@ -24,4 +24,4 @@ D. If you don't agree with the **rule in general**:
 
 ### What will happen when a rubocop offense is not fixed:
 - Lazy people may take the "no time to fix" gateway, but it's easier to catch a liar than a one-legged pirate.
-- Salty people may usually argue total or partial disagreement with a rule, codebase conventions will prevail overt individual opinions most of the time because consistency is important in code readability.
+- Salty people may usually argue total or partial disagreement with a rule, codebase conventions will prevail over individual opinions most of the time because consistency is important in code readability.
