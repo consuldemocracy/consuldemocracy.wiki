@@ -15,7 +15,7 @@ B. If you **don't have time** or is complex to fix:
 - Explain your reasons in the PR description with a reference to the created issue
 
 C. If you don't agree with the rule for a that **particular occurrence**:
-- Add an exception for that file on .rubocop_todo.yml using `rubocop --auto-gen-config` on an individual commit.
+- Add an exception for that file on .rubocop_todo.yml using `rubocop --auto-gen-config` on an individual commit. Or even better is an explicit exception on the line where the offense occurs with something like `# rubocop:disable Lint/RescueException`
 - Explain your reasons to make that occurrence an exception on the PR description.
 
 D. If you don't agree with the **rule in general**:
