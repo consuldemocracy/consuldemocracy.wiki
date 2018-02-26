@@ -4,7 +4,7 @@ We've disabled all rubocop rules by default, and one by one we're enabling them 
 
 A. You can configure rubocop on your text editor/IDE using a plugin, but command line usage is okey too.
 
-B. Before creating a PR you can check with rubocop all the files that your branch has modified with a git alias like https://github.com/bertocq/dotfiles/blob/master/.gitconfig#L81 `rud = "!sh -c \"git diff --name-only --diff-filter=d $1..HEAD | grep -E 'rb|rake|Gemfile|ru' | xargs rubocop -a\" -"` This will check your entire PR
+B. Before creating a PR you can check with rubocop all the files that your branch has modified with `git diff --name-only --diff-filter=d master..HEAD | grep -E 'rb|rake|Gemfile|ru' | xargs rubocop -a`
 
 ### What to do when you see a rubocop offense:
 
@@ -20,7 +20,6 @@ C. If you don't agree with the rule for a that **particular occurrence**:
 
 D. If you don't agree with the **rule in general**:
 - Comply with the rule fixing the offense and open an issue to discuss about the rule, making a reference in the PR description.
-
 
 ### What will happen when a rubocop offense is not fixed:
 - Lazy people may take the "no time to fix" gateway, but it's easier to catch a liar than a one-legged pirate.
