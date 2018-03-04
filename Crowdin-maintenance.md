@@ -1,19 +1,28 @@
-Crowdin likes to both:
-- Send files that doesn't have any translated strings
-- Send empty files without even the locale on top
+When Crowdin sends a PR with all new translations, we have to look for some problems that may appear:
+- Empty files without any translated strings (happens for new languages or not completely translated ones)
+- Changes on the `rails.yml` files around the months listing (removing the dashes, or the first empty dash, or transforming dashes into numbers)
 
-That breaks rails... and they doesn't seem to care about fixing that.
+Those breaks rails... and take some time to catch.
 
-So whenever we get a Crowdin PR in order to merge it we must:
+## Steps to do a full Crowdin Maintenance:
 
-1. Stop the crowdin integration (pausing it at the settings > integrations page) so they won't overwrite our work meanwhile we're fixing things.
-2. `git checkout i18n_master`
-3. `git reset master`
-4. Remove all empty files with `find config/locales/ -empty -delete; git checkout -- config/locales/custom/.keep` I highly encourange you to create an alias for this on your bash files as `alias clearlocales='find config/locales/ -empty -delete; git checkout -- config/locales/custom/.keep'`
-5. Review all `rails.yml files as they replace dashes for month numbers, breaking rails conventions & making it crash with a ` undefined method `unshift' for #<Hash:0x00000005ca7e70>` alike error. You'll have to fix it manually like:  https://github.com/AyuntamientoMadrid/consul/commit/8d4914e25ec2196d292ca7e5483cfbee241f9ed7 
-6. `git add -A`
-7. `git commit -m "Update translations from Crowdin"`
-8. `git push -f`
-9. Wait for travis to pass
-10. Merge the PR
-11. ¡¡¡¡REMEMBER TO TURN ON AGAIN CROWDIN INTEGRATION!!!
+1. Stop the crowdin integration (pausing it at the Settings > Integrations page) so it won't overwrite our work meanwhile we're fixing things by sending additional commits to the `i18n_master` branch that it uses.
+2. Check the branch and undo all commits:
+```bash
+git checkout i18n_master;
+git reset master
+```
+3. Remove all empty files with:
+```bash
+find config/locales/ -empty -delete; git checkout -- config/locales/custom/.keep
+```
+4. Manually review all `rails.yml` checking mentioned problems.
+5. Add al files, commit and push:
+```bash
+git add -A
+git commit -m "Update translations from Crowdin"
+git push -f
+```
+6. Wait for travis build to pass
+7. Merge the PR
+8. Turn Crowdin Integration on back again
