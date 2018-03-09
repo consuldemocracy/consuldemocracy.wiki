@@ -10,24 +10,9 @@ To make a new release (**v0.12** for example...)
 
 ## 1. Update [CHANGELOG.md](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
 
-   1. Update the version number in the link of the **Unreleased** header `## [Unreleased](https://github.com/consul/consul/compare/v0.12...consul:master)`
-   3. Add pristine sections under the **Unreleased** header
-```
-    	### Added
-    	### Changed
-    	### Deprecated
-    	### Removed
-    	### Fixed
-    	### Security
-```
+   1. Update the version number for the new release at the top of the file:
 
-   4. At the bottom of the file update the versions list by changing the latest version number at:
-
-`[Unreleased]: https://github.com/consul/consul/compare/v0.12...consul:master`
-
-and adding a new line bellow it:
-
-`[0.12.0]: https://github.com/consul/consul/compare/v0.11...v0.12`
+`[0.14.0]: https://github.com/consul/consul/compare/v0.13...v0.14`
 
 ## 2. Update version number for consul.json
 At installation controller https://github.com/consul/consul/blob/master/app/controllers/installation_controller.rb#L15
