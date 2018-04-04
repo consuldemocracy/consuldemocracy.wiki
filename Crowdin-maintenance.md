@@ -9,7 +9,7 @@ Those breaks rails... and take some time to catch.
 1. Stop the crowdin integration (pausing it at the Settings > Integrations page) so it won't overwrite our work meanwhile we're fixing things by sending additional commits to the `i18n_master` branch that it uses.
 2. Check the branch and undo all commits:
 ```bash
-git checkout i18n_master;
+git checkout i18n_master
 git reset master
 ```
 3. Remove all empty files with:
