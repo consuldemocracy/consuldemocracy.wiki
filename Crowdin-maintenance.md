@@ -1,28 +1,23 @@
 When Crowdin sends a PR with all new translations, we have to look for some problems that may appear:
-- Empty files without any translated strings (happens for new languages or not completely translated ones)
-- Changes on the `rails.yml` files around the months listing (removing the dashes, or the first empty dash, or transforming dashes into numbers)
+- Changes on the `rails.yml` files around the months listing ([invalid translations of day, month, year](https://github.com/consul/consul/pull/2961/commits/0628a663aa6e7ecd306f111034a8267aaddfd1cc))
 
-Those breaks rails... and take some time to catch.
+Those will raise an exception :relieved:
 
 ## Steps to do a full Crowdin Maintenance:
 
-1. Stop the crowdin integration (pausing it at the Settings > Integrations page) so it won't overwrite our work meanwhile we're fixing things by sending additional commits to the `i18n_master` branch that it uses.
-2. Check the branch and undo all commits:
+1. Check a branch from the linked crowding branch (i18n_master) and squash all commits in another branch:
 ```bash
+git fetch
 git checkout i18n_master
-git reset master
+git checkout i18n_crowdin
+git reset $(git merge-base master i18n_crowdin)
 ```
-3. Remove all empty files with:
-```bash
-find config/locales/ -empty -delete; git checkout -- config/locales/custom/.keep
-```
-4. Manually review all `rails.yml` checking mentioned problems.
-5. Add al files, commit and push:
+2. Manually review all `rails.yml` checking mentioned problems.
+3. Add al files, commit and push:
 ```bash
 git add -A
 git commit -m "Update translations from Crowdin"
-git push -f
 ```
-6. Wait for travis build to pass
-7. Merge the PR
-8. Turn Crowdin Integration on back again
+4. Wait for travis build to pass
+5. Merge the PR
+6. Sync branch `i18n_master` with `master`
