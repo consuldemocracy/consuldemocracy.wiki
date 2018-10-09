@@ -21,3 +21,7 @@ git commit -m "Update translations from Crowdin"
 4. Wait for travis build to pass
 5. Merge the PR
 6. Sync branch `i18n_master` with `master`
+
+If adding a new language:
+7. Add it to the available locales in application.rb
+8. Add fallback locale if it's a dialect of another language
