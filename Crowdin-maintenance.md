@@ -1,5 +1,5 @@
 When Crowdin sends a PR with all new translations, we have to look for some problems that may appear:
-- Changes on the `rails.yml` files around the months listing ([invalid translations of day, month, year](https://github.com/consul/consul/pull/2961/commits/0628a663aa6e7ecd306f111034a8267aaddfd1cc))
+- Changes on the `rails.yml` files around the months listing ([invalid translations for day, month, year](https://github.com/consul/consul/pull/2961/commits/0628a663aa6e7ecd306f111034a8267aaddfd1cc))
 
 Those will raise an exception :relieved:
 
