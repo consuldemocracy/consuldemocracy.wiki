@@ -9,7 +9,7 @@ Those will raise an exception :relieved:
 ```bash
 git fetch
 git checkout i18n_master
-git checkout i18n_crowdin
+git checkout -b i18n_crowdin
 git reset $(git merge-base master i18n_crowdin)
 ```
 2. Manually review all `rails.yml` checking mentioned problems.
