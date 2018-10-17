@@ -25,4 +25,4 @@ git commit -m "Update translations from Crowdin"
 Note: 
 If adding a new language:
 1. Add it to the available locales in application.rb
-2. Add fallback locale if it's a dialect of another language in application.rb
+2. Add a fallback rule if a language other than English is more appropriate
