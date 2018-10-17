@@ -11,16 +11,13 @@ git fetch
 git checkout i18n_master
 git checkout -b i18n_crowdin
 git reset $(git merge-base master i18n_crowdin)
-```
-2. Manually review all `rails.yml` checking mentioned problems.
-3. Add al files, commit and push:
-```bash
 git add -A
 git commit -m "Update translations from Crowdin"
 ```
-4. Wait for travis build to pass
-5. Merge the PR
-6. Sync branch `i18n_master` with `master`
+2. Manually fix all `rails.yml` checking mentioned problems.
+3. Wait for travis build to pass
+4. Merge the PR
+5. Sync branch `i18n_master` with `master`
 
 Note: 
 If adding a new language:
