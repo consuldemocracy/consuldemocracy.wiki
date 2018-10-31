@@ -8,6 +8,34 @@ Before you go into creating the release, check:
 
 To make a new release (**v0.12** for example...)
 
+## 0. Configure the github_changelog_generator gem
+- Sync with the `changelog` branch
+```
+git checkout master
+git pull origin master
+git fetch
+git checkout changelog
+git pull origin changelog
+git merge master
+```
+
+- Add a personal Github token to the `secrets.yml` in the `development` block:
+```
+github_changelog_token: "your_token"
+```
+
+- Update the Release version in `Rakefile`:
+```
+config.since_tag = 'v0.15'
+config.future_release = 'v0.16'
+```
+
+- Run the rake task:
+`bin/rake changelog`
+
+- Restructure the PRs in the generate changelog into sections (budgets, proposals, styles, etc).
+Check out previous Releases for reference
+
 ## 1. Update [CHANGELOG.md](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
 
    1. Update the version number for the new release at the top of the file:
