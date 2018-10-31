@@ -63,6 +63,3 @@ Just in case we missed mentioning some important rake task, deprecation, etc..
   - Twitter
   - Community
 
-## 9. Create a new milestone 
-v0.13 in this case, with the issues & PR's to be included on that release, and plan to complete it for no longer than 1 month later. (like https://github.com/consul/consul/milestone/6)
-
