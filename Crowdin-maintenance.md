@@ -1,25 +1,28 @@
-When Crowdin sends a PR with all new translations, we have to look for some problems that may appear:
-- Changes on the `rails.yml` files around the months listing ([invalid translations for day, month, year](https://github.com/consul/consul/pull/2961/commits/0628a663aa6e7ecd306f111034a8267aaddfd1cc))
+## Steps to do a full Crowdin update:
 
-Those will raise an exception :relieved:
+**In Crowdin:**
+1. Click "Pause Sync" and then "Resume" from the [Github section](https://crowdin.com/project/consul/settings#integration).
+2. Approve all translations from the [proofreader view](https://www.youtube.com/watch?v=BXFOZ3bkTGc).
+3. Click "Build project" from [settings](https://crowdin.com/project/consul/settings#translations).
 
-## Steps to do a full Crowdin Maintenance:
 
+**In your local machine:**
 1. Check a branch from the linked crowding branch (i18n_master) and squash all commits in another branch:
 ```bash
 git fetch
 git checkout i18n_master
+git branch -D i18n_crowdin
 git checkout -b i18n_crowdin
 git reset $(git merge-base master i18n_crowdin)
 git add -A
 git commit -m "Update translations from Crowdin"
 ```
-2. Manually fix all `rails.yml` checking mentioned problems.
-3. Wait for travis build to pass
-4. Merge the PR
-5. Sync branch `i18n_master` with `master`
+2. Wait for travis build to pass.
+3. Merge the PR.
+4. Delete the i18n_master branch in Github (Crowdin will regenerate it when necessary).
 
-Note: 
+**Notes:**
+
 If adding a new language:
-1. Add it to the available locales in application.rb
-2. Add a fallback rule if a language other than English is more appropriate
+1. Add it to the available locales in application.rb.
+2. Add a fallback rule if a language other than English is more appropriate.
