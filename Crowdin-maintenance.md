@@ -10,12 +10,14 @@
 1. Check a branch from the linked crowding branch (i18n_master) and squash all commits in another branch:
 ```bash
 git fetch
+git branch -D i18n_master
 git checkout i18n_master
 git branch -D i18n_crowdin
 git checkout -b i18n_crowdin
 git reset $(git merge-base master i18n_crowdin)
 git add -A
 git commit -m "Update translations from Crowdin"
+git push origin -f i18n_crowdin
 ```
 2. Wait for travis build to pass.
 3. Merge the PR.
