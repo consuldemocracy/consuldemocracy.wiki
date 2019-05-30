@@ -28,3 +28,8 @@ git push origin -f i18n_crowdin
 If adding a new language:
 1. Add it to the available locales in application.rb.
 2. Add a fallback rule if a language other than English is more appropriate.
+
+**Gotchas**
+English is the base language in Crowdin, however we also write translations in Spanish directly in Github. Crowdin expects a single language to be maintained from Github and the other languages from Crowdin. This sometimes creates unaccounted behaviours in the Spanish locale (`es`). So please review carefully the Spanish translations and take into account these points:
+  - If a translations is obsolete, go to Crowdin and approve the correct translations for that key.
+  - If a translations is missing, add it manually in Crowdin and sync again with Github, clicking on "Sync Now" from the [Crowdin Integrations page](https://crowdin.com/project/consul/settings#integration).
