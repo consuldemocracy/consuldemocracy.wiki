@@ -27,6 +27,7 @@ git push origin -f i18n_crowdin
 
 If adding a new language:
 1. Add it to the available locales in application.rb.
+2. Make sure the name of the locale is correctly translated in `/config/locales/<language_id>/i18n.yml`.
 2. Add a fallback rule if a language other than English is more appropriate.
 
 **Gotchas:**
