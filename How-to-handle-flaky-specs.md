@@ -11,7 +11,7 @@ We'll use the following failure as an example:
 ### 1. Confirm it's a flaky
 Try to reproduce the spec failure in localhost (on the correct git branch)
 
-### 2. Search for open/closed issues
+### 2. Search for open issues
 Check if there's an open issue with the failure name `Poll Officing Officing dashboard available for multiple sessions` on the issue title https://github.com/consul/consul/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%22Flaky+spec%22
 
 ### 3. Create a flaky spec issue
