@@ -10,13 +10,8 @@ B. Before creating a PR you can check with rubocop all the files that your branc
 
 A. Just fix it.
 
-B. If you **don't have time** or is complex to fix:
-- **Open an Issue to solve it later on**.
-- Explain your reasons in the PR description with a reference to the created issue
-
-C. If you don't agree with the rule for a that **particular occurrence**:
-- Add an exception for that file on .rubocop_todo.yml using `rubocop --auto-gen-config` on an individual commit. Or even better is an explicit exception on the line where the offense occurs with something like `# rubocop:disable Lint/RescueException`
+B. If you don't agree with the rule for a that **particular occurrence**:
 - Explain your reasons to make that occurrence an exception on the PR description.
 
-D. If you don't agree with the **rule in general**:
+C. If you don't agree with the **rule in general**:
 - Comply with the rule fixing the offense and open an issue to discuss about the rule, making a reference in the PR description.
