@@ -27,7 +27,9 @@ config.future_release = 'v0.16'
 
 - Run the rake task:
 
-`bin/rake changelog`
+```
+bin/rake changelog
+```
 
 ## 1. Update [CHANGELOG.md](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
    1. Restructure the PRs in the generate changelog into sections (budgets, proposals, styles, etc). Check out previous releases for reference
