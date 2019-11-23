@@ -9,28 +9,22 @@ Before you go into creating the release, check:
 To make a new release (**v0.12** for example...)
 
 ## 0. Configure the github_changelog_generator gem
-- Sync with the `changelog` branch
-```
-git checkout master
-git pull origin master
-git fetch
-git checkout changelog
-git pull origin changelog
-git merge master
-```
 
 - Add a personal Github token to the `secrets.yml` in the `development` block:
+
 ```
 github_changelog_token: "your_token"
 ```
 
 - Update the Release version in `Rakefile`:
+
 ```
 config.since_tag = 'v0.15'
 config.future_release = 'v0.16'
 ```
 
 - Run the rake task:
+
 `bin/rake changelog`
 
 - Restructure the PRs in the generate changelog into sections (budgets, proposals, styles, etc).
@@ -43,14 +37,17 @@ Check out previous Releases for reference
 `[0.14.0]: https://github.com/consul/consul/compare/v0.13...v0.14`
 
 ## 2. Update version number for consul.json
+
 At installation controller https://github.com/consul/consul/blob/master/app/controllers/installation_controller.rb#L15
 
 ## 3. Commit changes on both files with "Release v0.12"
 
 ## 4. Create Release Draft
+
 Go [create a new Release draft](https://github.com/consul/consul/releases/new) with [the template](https://github.com/consul/consul/wiki/Release-Template/_edit), and fill some introductory text about important release details.
 
 ## 5. Check every mentioned PR in the changelog
+
 Just in case we missed mentioning some important rake task, deprecation, etc..
 
 ## 6. Ask for a Draft review from a second person
