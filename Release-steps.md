@@ -10,6 +10,8 @@ To make a new release (**v0.12** for example...)
 
 ## 0. Configure the github_changelog_generator gem
 
+:warning: We're having issues with the github_changelog_generator gem; it only seems to add part of the merged pull requests. Another option is to install the [github_fast_changelog](https://github.com/jhawthorn/github_fast_changelog) gem and run `export GITHUB_ACCESS_TOKEN=my_github_token; git rev-list current_version...master | github_fast_changelog consul/consul >> CHANGELOG.md` (replace `my_github_token` and `current_version` with your token and the tag for the previous release).
+
 - Add a personal Github token to the `secrets.yml` in the `development` block:
 
 ```
@@ -27,14 +29,9 @@ config.future_release = 'v0.16'
 
 `bin/rake changelog`
 
-- Restructure the PRs in the generate changelog into sections (budgets, proposals, styles, etc).
-Check out previous Releases for reference
-
 ## 1. Update [CHANGELOG.md](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
-
-   1. Update the version number for the new release at the top of the file:
-
-`[0.14.0]: https://github.com/consul/consul/compare/v0.13...v0.14`
+   1. Restructure the PRs in the generate changelog into sections (budgets, proposals, styles, etc). Check out previous releases for reference
+   1. Update the version number for the new release at the top of the file: `[0.14.0]: https://github.com/consul/consul/compare/v0.13...v0.14`
 
 ## 2. Update version number for consul.json
 
