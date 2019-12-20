@@ -15,7 +15,7 @@ Try to reproduce the spec failure in localhost (on the correct git branch)
 Check if there's an open issue with the failure name `Poll Officing Officing dashboard available for multiple sessions` on the issue title https://github.com/consul/consul/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3A%22Flaky+spec%22
 
 ### 3. Create a flaky spec issue
-Open a new issue using the template https://github.com/consul/consul/issues/new?template=flakies.md&title=Flaky%20spec:%20&labels=Flaky%20spec,PRs-welcome and fill it:
+Open a new issue using the template https://github.com/consul/consul/issues/new?template=flakies.md&title=Flaky%20spec:%20&labels=Flaky%20spec and fill it:
 - Append to existing `Flaky spec: ` **title** the failing test name `Poll Officing Officing dashboard available for multiple sessions` so it will be easy to find in the future.
 - Search at travis build `Randomized with seed`, copy that seed number and at the PR description replace **`FILL_WITH_RANDOM_SEED`** with the number
 - Replace **FILL_WITH_FAILURE_REPORT** at the PR description with the complete failure (like the example code used at the beginning of this list)
