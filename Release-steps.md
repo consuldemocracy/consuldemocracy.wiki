@@ -53,7 +53,9 @@ Just in case we missed mentioning some important rake task, deprecation, etc..
 
 ## 7. Publish release 🎉!!
 
-## 8. Announce at:
+## 8. Update the [installer](https://github.com/consul/installer) so it install the released version
+
+## 9. Announce at:
   - Gitter
   - Slack
   - Twitter
