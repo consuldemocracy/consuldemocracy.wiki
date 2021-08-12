@@ -21,8 +21,8 @@ github_changelog_token: "your_token"
 - Update the Release version in `Rakefile`:
 
 ```
-config.since_tag = 'v0.15'
-config.future_release = 'v0.16'
+config.since_tag = "1.1.0"
+config.future_release = "1.2.0"
 ```
 
 - Run the rake task:
