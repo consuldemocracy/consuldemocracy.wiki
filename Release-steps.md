@@ -46,27 +46,18 @@ done
 
 
 
-## 0. Configure the github_changelog_generator gem
+## 0. Configure the github_fast_changelog gem
 
-:warning: We're having issues with the github_changelog_generator gem; it only seems to add part of the merged pull requests. Another option is to install the [github_fast_changelog](https://github.com/jhawthorn/github_fast_changelog) gem and run `export GITHUB_ACCESS_TOKEN=my_github_token; git rev-list current_version...master | github_fast_changelog consul/consul >> CHANGELOG.md` (replace `my_github_token` and `current_version` with your token and the tag for the previous release).
-
-- Add a personal Github token to the `secrets.yml` in the `development` block:
+Add a personal Github token to the `secrets.yml` in the `development` block:
 
 ```
 github_changelog_token: "your_token"
 ```
 
-- Update the Release version in `Rakefile`:
+Then run (replace `my_github_token` and `current_version` with your token and the tag for the previous release):
 
 ```
-config.since_tag = "1.1.0"
-config.future_release = "1.2.0"
-```
-
-- Run the rake task:
-
-```
-bin/rake changelog
+export GITHUB_ACCESS_TOKEN=my_github_token; git rev-list current_version...master | github_fast_changelog consul/consul >> CHANGELOG.md`
 ```
 
 ## 1. Update [CHANGELOG.md](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
