@@ -48,7 +48,11 @@ done
 
 ## 0. Configure the github_fast_changelog gem
 
-Run the following command, replacing `my_github_token` and `current_version` with your token and the tag for the previous release:
+First, you need to install the `github_fast_changelog` gem on your local machine:
+
+`gem install github_fast_changelog`
+
+Then, run the following command, replacing `my_github_token` and `current_version` with your token and the tag for the previous release:
 
 ```
 export GITHUB_ACCESS_TOKEN=my_github_token; git rev-list current_version...master | github_fast_changelog consul/consul >> CHANGELOG.md
