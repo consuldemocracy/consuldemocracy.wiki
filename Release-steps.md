@@ -57,7 +57,7 @@ github_changelog_token: "your_token"
 Then run (replace `my_github_token` and `current_version` with your token and the tag for the previous release):
 
 ```
-export GITHUB_ACCESS_TOKEN=my_github_token; git rev-list current_version...master | github_fast_changelog consul/consul >> CHANGELOG.md`
+export GITHUB_ACCESS_TOKEN=my_github_token; git rev-list current_version...master | github_fast_changelog consul/consul >> CHANGELOG.md
 ```
 
 ## 1. Update [CHANGELOG.md](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
