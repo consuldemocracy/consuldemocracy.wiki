@@ -48,13 +48,7 @@ done
 
 ## 0. Configure the github_fast_changelog gem
 
-Add a personal Github token to the `secrets.yml` in the `development` block:
-
-```
-github_changelog_token: "your_token"
-```
-
-Then run (replace `my_github_token` and `current_version` with your token and the tag for the previous release):
+Run the following command, replacing `my_github_token` and `current_version` with your token and the tag for the previous release:
 
 ```
 export GITHUB_ACCESS_TOKEN=my_github_token; git rev-list current_version...master | github_fast_changelog consul/consul >> CHANGELOG.md
