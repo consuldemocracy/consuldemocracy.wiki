@@ -44,13 +44,13 @@ do
 done
 ```
 
-
-
 ## 0. Configure the github_fast_changelog gem
 
 First, you need to install the `github_fast_changelog` gem on your local machine:
 
-`gem install github_fast_changelog`
+```
+gem install github_fast_changelog
+```
 
 Then, run the following command, replacing `my_github_token` and `current_version` with your token and the tag for the previous release:
 
