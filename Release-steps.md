@@ -44,20 +44,6 @@ do
 done
 ```
 
-## 0. Configure the github_fast_changelog gem
-
-First, you need to install the `github_fast_changelog` gem on your local machine:
-
-```
-gem install github_fast_changelog
-```
-
-Then, run the following command, replacing `my_github_token` and `current_version` with your token and the tag for the previous release:
-
-```
-export GITHUB_ACCESS_TOKEN=my_github_token; git rev-list current_version...master | github_fast_changelog consul/consul >> CHANGELOG.md
-```
-
 ## 1. Update [CHANGELOG.md](https://github.com/consul/consul/blob/master/CHANGELOG.md) file:
    1. Restructure the PRs in the generate changelog into sections (budgets, proposals, styles, etc). Check out previous releases for reference
    1. Update the version number for the new release at the top of the file: `[0.14.0]: https://github.com/consul/consul/compare/v0.13...v0.14`
