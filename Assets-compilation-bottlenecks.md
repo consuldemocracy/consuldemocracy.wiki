@@ -22,7 +22,7 @@ Splitting application.scss in two files (one for our CSS and one for vendored CS
 * About 85% of the time needed to compile application.scss is caused by our own CSS
 * About 15% of the time needed to compile application.scss is caused by vendored CSS
 
-So it looks like we've got two ways f reducing compilation time:
+So it looks like we've got two ways of reducing compilation time:
 
 1. Replace CKEditor or find a way to make its assets compile faster
 2. Write less CSS (we've got almost 15,000 thousand lines of CSS code)
