@@ -26,3 +26,4 @@ So it looks like we've got two ways of reducing compilation time:
 
 1. Replace CKEditor or find a way to make its assets compile faster
 2. Write less CSS (we've got almost 15,000 thousand lines of CSS code)
+3. By the year 2027 or so (when browser support is almost universal), we could replace `margin-#{$global-left}` with `margin-inline-start` and `margin-#{$global-right}` with `margin-inline-end` and remove the need for an additional `application-rtl` stylesheet
