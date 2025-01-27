@@ -1,8 +1,8 @@
 ## Steps to do a full Crowdin update:
 
 **In Crowdin:**
-1. Click "Pause Sync" and then "Resume" from the [Github section](https://crowdin.com/project/consul/settings#integration).
-2. Approve all translations from the [proofreader view](https://www.youtube.com/watch?v=BXFOZ3bkTGc).
+1. Manage the questions and suggestions from translators and latest changes since the last release.
+2. Once all changes managed and have been sended to i18n_master branch on GitHub, then click "Pause Sync" from [Github section](https://crowdin.com/project/consul/settings#integration).
 
 **In your local machine:**
 1. Check a branch from the linked crowding branch (i18n_master) and squash all commits in another branch:
@@ -13,13 +13,20 @@ git checkout i18n_master
 git branch -D i18n_crowdin
 git checkout -b i18n_crowdin
 git reset $(git merge-base master i18n_crowdin)
+git checkout config/locales/{en,es}
 git add -A
 git commit -m "Update translations from Crowdin"
 git push origin -f i18n_crowdin
 ```
-2. Wait for travis build to pass.
-3. Merge the PR.
-4. Delete the i18n_master branch in Github (Crowdin will regenerate it when necessary).
+**In GitHub:**
+1. Create PR "Update translations from Crowdin" from i18n_crowdin branch.
+2. Access to [branches](https://github.com/consuldemocracy/consuldemocracy/settings/branches) and remove the branch protection rule from i18n_master.
+3. Merge PR "Update translations from Crowdin".
+4. Delete the i18n_master branch (Crowdin will regenerate it when necessary).
+5. Access to [branches](https://github.com/consuldemocracy/consuldemocracy/settings/branches) again and add the branch protection rule from i18n_master.
+
+**In Crowdin:**
+1. In order to allow Crowdin send the new i18n_master branch on GitHub, then click "Resume" from [Github section](https://crowdin.com/project/consul/settings#integration).
 
 **Notes:**
 
