@@ -3,8 +3,6 @@
 **In Crowdin:**
 1. Click "Pause Sync" and then "Resume" from the [Github section](https://crowdin.com/project/consul/settings#integration).
 2. Approve all translations from the [proofreader view](https://www.youtube.com/watch?v=BXFOZ3bkTGc).
-3. Click "Build project" from [settings](https://crowdin.com/project/consul/settings#translations).
-
 
 **In your local machine:**
 1. Check a branch from the linked crowding branch (i18n_master) and squash all commits in another branch:
