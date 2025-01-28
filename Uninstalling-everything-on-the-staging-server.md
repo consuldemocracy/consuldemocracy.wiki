@@ -16,6 +16,11 @@ sudo -u postgres dropdb consul_staging
 sudo -u postgres dropuser deploy
 sudo apt-get clean
 sudo apt remove --yes --purge autoconf automake autotools-dev bison build-essential cpp-13 dpkg-dev fakeroot g++ g++-13 git git-man libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl libasan8 libatomic1 liberror-perl libfakeroot libffi-dev libgcc-13-dev libgdbm-dev libitm1 liblsan0 libncurses-dev libpq5 libpq-dev libquadmath0 libreadline-dev libtsan2 libubsan1 libyaml-dev m4 nginx nginx-common patch postgresql postgresql-16 postgresql-client-16 postgresql-client-common postgresql-common postgresql-contrib sysstat
+sudo apt --yes autoremove
+cd ~
+rm -rf ~/.rvm ~/.bundle ~/.gem ~/.config/systemd/ ~/.fnm
+rm -rf ~/consul
+crontab -r
 ```
 
 ### Remove the SSL certificate (optional)
@@ -23,11 +28,7 @@ sudo apt remove --yes --purge autoconf automake autotools-dev bison build-essent
 If we also want to remove the SSL certificate (**don't do this often**; once per new release at most), run:
 
 ```bash
-sudo apt --yes autoremove
-cd ~
-rm -rf ~/.rvm ~/.bundle ~/.gem ~/.config/systemd/ ~/.fnm
-rm -rf ~/consul
-crontab -r
+sudo apt remove --yes --purge binutils gcc gcc-11-base gcc-12-base libc6-dev libc-dev-bin libssl-dev linux-libc-dev libssl-doc make python-certbot-nginx software-properties-common zlib1g-dev
 ```
 
 ### Remove Errbit
