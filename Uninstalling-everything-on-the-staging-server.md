@@ -59,7 +59,7 @@ delgroup wheel
 
 ### Before running the installer (important!)
 
-If you want to keep the existing SSH certificate, in the installer's code, comment the lines that execute `certbot`.
+If you want to keep the existing SSL certificate, in the installer's code, comment the lines that execute `certbot`.
 
 ### After running the installer
 
