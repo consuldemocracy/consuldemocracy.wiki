@@ -9,11 +9,9 @@ systemctl --user stop puma_consul_staging.socket
 systemctl --user disable puma_consul_staging.socket
 systemctl --user stop puma_consul_staging
 systemctl --user disable puma_consul_staging
-# RAILS_ENV=production EXECJS_RUNTIME=Disabled bundle exec bin/delayed_job -n 2 stop
 RAILS_ENV=staging EXECJS_RUNTIME=Disabled bundle exec bin/delayed_job -n 2 stop
 killall ruby
 killall fnm
-# sudo -u postgres dropdb consul_production
 sudo -u postgres dropdb consul_staging
 sudo -u postgres dropuser deploy
 sudo apt-get clean
