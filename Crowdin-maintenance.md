@@ -2,7 +2,7 @@
 
 **In Crowdin:**
 1. Manage the questions and suggestions from translators and latest changes since the last release.
-2. Once all changes managed and have been sended to i18n_master branch on GitHub, then click "Pause Sync" from [Github section](https://crowdin.com/project/consul/settings#integration).
+2. Once all changes managed and have been sended to i18n_master branch on GitHub, then click "Pause Sync" from [Github section](https://crowdin.com/project/consul/integrations/system/github).
 
 **In your local machine:**
 1. Check a branch from the linked crowding branch (i18n_master) and squash all commits in another branch:
