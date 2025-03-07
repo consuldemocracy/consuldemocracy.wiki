@@ -4,5 +4,6 @@
 4. Make sure the parser gem is compatible with the new version of Ruby (if it isn't, you'll get a warning when starting the Rails console); run `bundle update parser` if that isn't the case.
 5. Update the `Gemfile` so the `debug` gem uses the version that comes with the new version of Ruby. You can check that at [Ruby Standard Gems](https://stdgems.org/).
 6. (When upgrading to a new major/minor version of Ruby) Check whether there are some Rubocop rules that apply to the new version of Ruby.
+7. In the pull request you open, pay particular attention to the test suite logs, since there might be warnings there.
 
 Changes in the code that take advantage of new features included in the new version of Ruby should be addressed in a different pull request.
