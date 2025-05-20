@@ -1,4 +1,4 @@
-:info: Only take these steps into account when upgrading to a new major or minor version of Rails. Upgrading to a patch version should be straightforward.
+:information_source: Only take these steps into account when upgrading to a new major or minor version of Rails. Upgrading to a patch version should be straightforward.
 
 1. Change the `Gemfile` to use the new version of Rails.
 2. Run `bundle` so you installed the gems. If some gems aren't compatible with the new version of Rails, you'll probably have to upgrade those gems.
