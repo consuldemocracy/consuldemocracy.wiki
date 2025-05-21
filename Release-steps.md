@@ -11,7 +11,7 @@ Everybody loves releases, but there are many things to do and it's easy to miss 
 8. Once it's approved, merge the pull request to update Crowdin translations.
 9. Once it's approved, update the release date in the pull request that updates the CHANGELOG and merge it.
 10. Rebase the `demo` branch against the `master` branch and deploy it to the demo server.
-11. Update the [technical documentation](https://docs.consuldemocracy.org/tech_docs) so it includes the new release. For non-patch releases, this includes creating a new branch with a `docs-` prefix. Make sure not to overwrite changes done by people editing the documentation via gitbook.
+11. Update the [technical documentation](https://docs.consuldemocracy.org/tech_docs) so it includes the new release. For non-patch releases, this includes creating a new branch with a `docs-` prefix. **Make sure not to overwrite changes done by people editing the documentation via gitbook**.
 12. Check "Create a discussion for this release" in the release draft.
 13. Update the link to the CHANGELOG in the release draft and publish the release.
 14. Edit the release in order to add a link to the release discussion. Check previous releases for references.
