@@ -82,3 +82,26 @@ do
   i18n-tasks check-consistent-interpolations -l $locale
 done
 ```
+
+## Checking missing translations in Spanish
+
+In this project we maintain translations in two languages: English (:en) and Spanish (:es). However, our existing i18n tests only ensure that no keys are missing in English.
+
+This section helps you verify that no keys are missing in Spanish as well. 
+
+To do this:
+1. Edit the config/i18n-tasks.yml file.
+2. Update the following setting:
+```yml
+# Before:
+locales: [en]
+
+# After:
+locales: [es]
+```
+3. Run the following test command:
+`rspec spec/i18n_spec.rb`
+
+This will execute the unused_keys and related i18n checks for the Spanish locale.
+
+Once you’ve confirmed that no translations are missing in Spanish, you can revert the locales setting in config/i18n-tasks.yml back to [en] to restore the default behavior.
