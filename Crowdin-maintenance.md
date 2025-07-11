@@ -89,19 +89,9 @@ In this project we maintain translations in two languages: English (:en) and Spa
 
 This section helps you verify that no keys are missing in Spanish as well. 
 
-To do this:
-1. Edit the config/i18n-tasks.yml file.
-2. Update the following setting:
-```yml
-# Before:
-locales: [en]
-
-# After:
-locales: [es]
+To do this run the following task command:
+```bash
+i18n-tasks missing -l es
 ```
-3. Run the following test command:
-`rspec spec/i18n_spec.rb`
 
-This will execute the unused_keys and related i18n checks for the Spanish locale.
-
-Once you’ve confirmed that no translations are missing in Spanish, you can revert the locales setting in config/i18n-tasks.yml back to [en] to restore the default behavior.
+This will execute the missing i18n task for the Spanish locale.
