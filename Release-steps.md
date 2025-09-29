@@ -1,6 +1,6 @@
 Everybody loves releases :smile:, but there are many things to do and it's easy to miss one. Here's a checklist.
 
-1. Open a pull request updating the CHANGELOG and changing `app/controllers/installation_controller.rb`. Check pull requests for previous releases for references.
+1. Open a pull request updating the CHANGELOG and changing `app/controllers/installation_controller.rb` and `publiccode.yml`. Check pull requests for previous releases for references.
 2. Open a pull request to [update Crowdin translations](https://github.com/consuldemocracy/consuldemocracy/wiki/Crowdin-maintenance) and add it to the CHANGELOG.
 3. Open a **draft** pull request for [the installer](https://github.com/consuldemocracy/installer/) to install the new version (in that pull request, use the release branch on the `git archive` line for now).
 4. Rebase the `demo-staging` branch against the release branch and deploy it to the staging server.
