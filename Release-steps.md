@@ -4,7 +4,7 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 2. Open a pull request to [update Crowdin translations](https://github.com/consuldemocracy/consuldemocracy/wiki/Crowdin-maintenance) and add it to the CHANGELOG.
 3. Open a **draft** pull request for [the installer](https://github.com/consuldemocracy/installer/) to install the new version (in that pull request, use the release branch on the `git archive` line for now).
 4. Rebase the `demo-staging` branch against the release branch and deploy it to the staging server.
-5. Create a new release draft. Check [previous releases](https://github.com/consuldemocracy/consuldemocracy/releases/) for references. **Don't add a tag yet to make sure you don't accidentally publishing it**.
+5. Create a new release draft. Check [previous releases](https://github.com/consuldemocracy/consuldemocracy/releases/) for references. **Don't add a tag yet to make sure you don't accidentally publish it**.
 6. Prepare the text of the announcement for our slack channel.
 7. Check there aren't any new patch releases for the current version of Ruby. Same with Rails.
 8. Check there aren't any pending security alerts.
