@@ -14,15 +14,16 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 12. Once it's approved, merge the pull request to update Crowdin translations.
 13. Run `i18n-tasks unused -l es` and `i18n-tasks missing -l es` to check Spanish translations are up to date.
 14. Check that in the pull request that updates the CHANGELOG there aren't any warnings in our CI when running the tests.
-15. Once it's approved, update the release date in the pull request that updates the CHANGELOG and merge it.
-16. Rebase the `demo` branch against the `master` branch and deploy it to the demo server.
-17. Update the [technical documentation](https://docs.consuldemocracy.org/tech_docs) so it includes the new release. For non-patch releases, this includes creating a new branch with a `docs-` prefix. **Make sure not to overwrite changes done by people editing the documentation via gitbook**.
+15. Update the [technical documentation](https://docs.consuldemocracy.org/tech_docs) so it includes the new release. For non-patch releases, this includes creating a new branch with a `docs-` prefix. **Make sure not to overwrite changes done by people editing the documentation via gitbook**.
+16. Once it's approved, update the release date in the pull request that updates the CHANGELOG and merge it.
+17. Rebase the `demo` branch against the `master` branch and deploy it to the demo server.
 18. Check "Create a discussion for this release" in the release draft.
 19. Update the link to the CHANGELOG in the release draft and publish the release.
 20. Edit the release in order to add a link to the release discussion. Check previous releases for references.
 21. Update the `git archive` line in the pull request to update the installer so it points to the just-generated tag.
 22. Once the tests have passed, merge the pull request to update the installer.
 23. Publish a new release for the installer. The version number should be the same as the version number of the new version of Consul.
-24. Send an announcement to the slack channel, including a link to the changelog, the release notes and the release discussion.
-25. Add a new column to our [Kanban project](https://github.com/orgs/consuldemocracy/projects/2) for the next version and automate it.
-26. When deleting an old column from the Kanban project, make sure to click on "delete all" before deleting the column itself (if you don't, you'll have to manually remove every pull request that was in that column one by one).
+24. In gitbook, mark the new release documentation as default.
+25. Send an announcement to the slack channel, including a link to the changelog, the release notes and the release discussion.
+26. Add a new column to our [Kanban project](https://github.com/orgs/consuldemocracy/projects/2) for the next version and automate it.
+27. When deleting an old column from the Kanban project, make sure to click on "delete all" before deleting the column itself (if you don't, you'll have to manually remove every pull request that was in that column one by one).
