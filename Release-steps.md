@@ -14,7 +14,7 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 12. Once it's approved, merge the pull request to update Crowdin translations.
 13. Run `i18n-tasks unused -l es` and `i18n-tasks missing -l es` to check Spanish translations are up to date.
 14. Check that in the pull request that updates the CHANGELOG there aren't any warnings in our CI when running the tests.
-15. For non-patch releases, create new spaces for English and Spanish in the [technical documentation](https://docs.consuldemocracy.org/tech_docs) and configure the github synchronization. This requires creating a new branch with a `docs-` prefix.
+15. For non-patch releases, create new spaces and variants for English and Spanish in the [technical documentation](https://docs.consuldemocracy.org/tech_docs) and configure the github synchronization. This requires creating a new branch with a `docs-` prefix.
 16. Once it's approved, update the release date in the pull request that updates the CHANGELOG and merge it.
 17. Rebase the `demo` branch against the `master` branch and deploy it to the demo server.
 18. Check "Create a discussion for this release" in the release draft.
