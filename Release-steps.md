@@ -10,7 +10,7 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 8. Check there aren't any pending security alerts.
 9. Create a temporary branch, make a commit introducing linter erros in Ruby, ERB, JavaScript and CSS files, and check that `bundle exec pronto run` is working properly.
 10. Comment the code in `config/initializers/sass.rb` and check there aren't any warnings when compiling the assets, other than the ones in external gems or node packages.
-11. Update the `axe_accessibility_tests` branch and run the test suite to check there aren't any accessibility regressions.
+11. Rebase the `axe_accessibility_tests` branch against the `master` branch and run the test suite to check there aren't any accessibility regressions.
 12. Once it's approved, merge the pull request to update Crowdin translations.
 13. Run `i18n-tasks unused -l es` and `i18n-tasks missing -l es` to check Spanish translations are up to date.
 14. Check that in the pull request that updates the CHANGELOG there aren't any warnings in our CI when running the tests.
