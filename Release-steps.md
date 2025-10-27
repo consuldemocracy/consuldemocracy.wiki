@@ -25,5 +25,5 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 23. Publish a new release for the installer. The version number should be the same as the version number of the new version of Consul.
 24. For patch releases, update the [technical documentation](https://docs.consuldemocracy.org/tech_docs) so it includes the new release. For non-patch releases, mark the variant for the new release (created earlier) as default and make sure they appear at the top of the variants list. **Make sure not to overwrite changes done by people editing the documentation via gitbook**.
 25. Send an announcement to the slack channel, including a link to the changelog, the release notes and the release discussion.
-26. Add a new column to our [Kanban project](https://github.com/orgs/consuldemocracy/projects/2) for the next version and automate it.
+26. Add a new column to our [Kanban project](https://github.com/orgs/consuldemocracy/projects/2) for the next version and update the "Pull request merged" workflow in the [project workflows](https://github.com/orgs/consuldemocracy/projects/2/workflows).
 27. When deleting an old column from the Kanban project, make sure to click on "delete all" before deleting the column itself (if you don't, you'll have to manually remove every pull request that was in that column one by one).
