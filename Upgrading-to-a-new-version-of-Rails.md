@@ -1,6 +1,6 @@
 :information_source: Only take these steps into account when upgrading to a new major or minor version of Rails. Upgrading to a patch version should be straightforward.
 
-1. Change the `Gemfile` to use the new version of Rails.
+1. Change the `Gemfile` and the `publiccode.yml` file to use the new version of Rails.
 2. Run `bundle` so you install the gems. If some gems aren't compatible with the new version of Rails, you'll probably have to upgrade those gems.
 3. Run `rails app:update` and carefully check which of the suggested changes should be included and which ones shouldn't. Ignore the "new framework defaults" initializer for now.
 4. Start a Rails console, a Rails server, and run one system test. If the application fails to start, find out why and fix it. The [Upgrading Ruby on Rails guide](https://guides.rubyonrails.org/upgrading_ruby_on_rails.html) might be helpful.
