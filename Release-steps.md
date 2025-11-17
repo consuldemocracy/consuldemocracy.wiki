@@ -17,7 +17,7 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 15. For non-patch releases, create new spaces and variants for English and Spanish in the [technical documentation](https://docs.consuldemocracy.org/tech_docs) and configure the github synchronization. This requires creating a new branch with a `docs-` prefix.
 16. Once it's approved, update the release date in both the CHANGELOG and publiccode.yml and merge the pull request updating them.
 17. Rebase the `demo` branch against the `master` branch and deploy it to the demo server.
-18. Check "Create a discussion for this release" in the release draft.
+18. Check "Create a discussion for this release" in the release draft and select the "Releases" category for that discussion.
 19. Update the link to the CHANGELOG in the release draft and publish the release.
 20. Edit the release in order to add a link to the release discussion. Check previous releases for references.
 21. Update the `git archive` line in the pull request to update the installer so it points to the just-generated tag.
