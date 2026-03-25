@@ -27,3 +27,4 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 25. Send an announcement to the slack channel, including a link to the changelog, the release notes and the release discussion.
 26. Add a new column to our [Kanban project](https://github.com/orgs/consuldemocracy/projects/2) for the next version and update the "Pull request merged" workflow in the [project workflows](https://github.com/orgs/consuldemocracy/projects/2/workflows).
 27. When deleting an old column from the Kanban project, make sure to click on "delete all" before deleting the column itself (if you don't, you'll have to manually remove every pull request that was in that column one by one).
+28. Check README.md and README_ES.md for broken or outdated links (Roadmap, Spanish docs index) and update them to match the current GitHub Projects and published documentation.
