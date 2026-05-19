@@ -28,7 +28,7 @@ git push origin -f i18n_crowdin
 6. Access to [branches](https://github.com/consuldemocracy/consuldemocracy/settings/branches) again and add the branch protection rule from i18n_master.
 
 **In Crowdin:**
-1. In order to allow Crowdin send the new i18n_master branch on GitHub, then click "Resume" from [Github section](https://crowdin.com/project/consul/settings#integration).
+1. In order to allow Crowdin send the new i18n_master branch on GitHub, then click "Resume" from [Github section](https://crowdin.com/project/consul/integrations/system/github).
 
 ## Notes
 
