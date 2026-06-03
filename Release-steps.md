@@ -1,6 +1,6 @@
 Everybody loves releases :smile:, but there are many things to do and it's easy to miss one. Here's a checklist.
 
-1. For major releases, make sure the `lib/tasks/consul.rake` file no longer runs obsolete tasks. Open a pull request to remove the obsolete tasks as well, if not already done. Also, rename the `execute_release_x.y.z_tasks` tasks so it uses the next version.
+1. For non-patch releases, make sure the `lib/tasks/consul.rake` file no longer runs obsolete tasks. Open a pull request to remove the obsolete tasks as well, if not already done. Also, rename the `execute_release_x.y.z_tasks` tasks so it uses the next version.
 2. Open a pull request updating the CHANGELOG and changing `app/controllers/installation_controller.rb` and `publiccode.yml`. Check pull requests for previous releases for references.
 3. Open a pull request to [update Crowdin translations](https://github.com/consuldemocracy/consuldemocracy/wiki/Crowdin-maintenance) and add it to the CHANGELOG.
 4. Open a **draft** pull request for [the installer](https://github.com/consuldemocracy/installer/) to install the new version (in that pull request, use the release branch on the `git archive` line for now).
