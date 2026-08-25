@@ -31,6 +31,7 @@ git push origin -f i18n_crowdin
 1. In order to allow Crowdin send the new i18n_master branch on GitHub, then click "Resume" from [Github section](https://crowdin.com/project/consul/integrations/system/github).
 
 ## Notes
+If a language reaches more than 50% translation completion in Crowdin, it should be added as a new available language.
 
 If adding a new language:
 1. Add it to the available locales in application.rb.
