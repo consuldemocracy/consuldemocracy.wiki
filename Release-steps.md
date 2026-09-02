@@ -7,7 +7,7 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 5. Rebase the `demo-staging` branch against the release branch and deploy it to the staging server.
 6. Create a new release draft. Check [previous releases](https://github.com/consuldemocracy/consuldemocracy/releases/) for references. **Don't add a tag yet to make sure you don't accidentally publish it**.
 7. Prepare the text of the announcement for our slack channel.
-8. Check there aren't any new patch releases for the current version of [Ruby](https://www.ruby-lang.org/en/). Same with [Rails](https://rubygems.org/gems/rails/versions) and [Node.js](https://nodejs.org/en/about/previous-releases).
+8. Check there aren't any new patch releases for the current version of [Ruby](https://www.ruby-lang.org/en/news/). Same with [Rails](https://rubygems.org/gems/rails/versions) and [Node.js](https://nodejs.org/en/about/previous-releases).
 9. Check there aren't any pending security alerts.
 10. Create a temporary branch, make a commit introducing linter errors in Ruby, ERB and CSS files, and check that `bundle exec pronto run` is working properly.
 11. Rebase the `axe_accessibility_tests` branch against the `master` branch and run the test suite to check there aren't any accessibility regressions.
