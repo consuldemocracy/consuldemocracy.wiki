@@ -16,7 +16,7 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 14. Check that in the pull request that updates the CHANGELOG there aren't any warnings in our CI when running the tests.
 15. For non-patch releases, create new spaces and variants for English and Spanish in the [technical documentation](https://docs.consuldemocracy.org/tech_docs) and configure the github synchronization. This requires creating a new branch with a `docs-` prefix.
 16. Uninstall Consul Democracy on the staging server and run the installer.
-17. Once it's approved, update the release date in both the CHANGELOG and publiccode.yml and merge the pull request updating them.
+17. Once it's approved, update the release date in both the CHANGELOG and publiccode.yml and merge the pull request updating them. Update the link to the CHANGELOG in the pull request description as well.
 18. Rebase the `demo` branch against the `master` branch and deploy it to the demo server.
 19. Check "Create a discussion for this release" in the release draft and select the "Releases" category for that discussion.
 20. Update the link to the CHANGELOG in the release draft and publish the release.
