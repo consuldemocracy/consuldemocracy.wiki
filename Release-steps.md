@@ -11,20 +11,18 @@ Everybody loves releases :smile:, but there are many things to do and it's easy 
 9. Check there aren't any pending security alerts.
 10. Create a temporary branch, make a commit introducing linter errors in Ruby, ERB and CSS files, and check that `bundle exec pronto run` is working properly.
 11. Rebase the `axe_accessibility_tests` branch against the `master` branch and run the test suite to check there aren't any accessibility regressions.
-12. Once it's approved, merge the pull request to update Crowdin translations.
-13. Run `i18n-tasks unused -l es` and `i18n-tasks missing -l es` to check Spanish translations are up to date.
-14. Check that in the pull request that updates the CHANGELOG there aren't any warnings in our CI when running the tests.
-15. For non-patch releases, create new spaces and variants for English and Spanish in the [technical documentation](https://docs.consuldemocracy.org/tech_docs) and configure the github synchronization. This requires creating a new branch with a `docs-` prefix.
-16. Uninstall Consul Democracy on the staging server and run the installer.
-17. Once it's approved, update the release date in both the CHANGELOG and publiccode.yml and merge the pull request updating them. Update the link to the CHANGELOG in the pull request description as well.
-18. Rebase the `demo` branch against the `master` branch and deploy it to the demo server.
-19. Check "Create a discussion for this release" in the release draft and select the "Releases" category for that discussion.
-20. Update the link to the CHANGELOG in the release draft and publish the release.
-21. Edit the release in order to add a link to the release discussion. Check previous releases for references.
-22. Update the `git archive` line in the pull request to update the installer so it points to the just-generated tag.
-23. Once the tests have passed, merge the pull request to update the installer.
-24. Publish a new release for the installer. The version number should be the same as the version number of the new version of Consul.
-25. For patch releases, update the [technical documentation](https://docs.consuldemocracy.org/tech_docs) so it includes the new release. For non-patch releases, mark the variant for the new release (created earlier) as default and make sure they appear at the top of the variants list. **Make sure not to overwrite changes done by people editing the documentation via gitbook**.
-26. Send an announcement to the slack channel, including a link to the changelog, the release notes and the release discussion.
-27. Add a new column to our [Kanban project](https://github.com/orgs/consuldemocracy/projects/2) for the next version and update the "Pull request merged" workflow in the [project workflows](https://github.com/orgs/consuldemocracy/projects/2/workflows).
-28. When deleting an old column from the Kanban project, make sure to click on "delete all" before deleting the column itself (if you don't, you'll have to manually remove every pull request that was in that column one by one).
+12. Check that in the pull request that updates the CHANGELOG there aren't any warnings in our CI when running the tests.
+13. For non-patch releases, create new spaces and variants for English and Spanish in the [technical documentation](https://docs.consuldemocracy.org/tech_docs) and configure the github synchronization. This requires creating a new branch with a `docs-` prefix.
+14. Uninstall Consul Democracy on the staging server and run the installer.
+15. Once it's approved, update the release date in both the CHANGELOG and publiccode.yml and merge the pull request updating them. Update the link to the CHANGELOG in the pull request description as well.
+16. Rebase the `demo` branch against the `master` branch and deploy it to the demo server.
+17. Check "Create a discussion for this release" in the release draft and select the "Releases" category for that discussion.
+18. Update the link to the CHANGELOG in the release draft and publish the release.
+19. Edit the release in order to add a link to the release discussion. Check previous releases for references.
+20. Update the `git archive` line in the pull request to update the installer so it points to the just-generated tag.
+21. Once the tests have passed, merge the pull request to update the installer.
+22. Publish a new release for the installer. The version number should be the same as the version number of the new version of Consul.
+23. For patch releases, update the [technical documentation](https://docs.consuldemocracy.org/tech_docs) so it includes the new release. For non-patch releases, mark the variant for the new release (created earlier) as default and make sure they appear at the top of the variants list. **Make sure not to overwrite changes done by people editing the documentation via gitbook**.
+24. Send an announcement to the slack channel, including a link to the changelog, the release notes and the release discussion.
+25. Add a new column to our [Kanban project](https://github.com/orgs/consuldemocracy/projects/2) for the next version and update the "Pull request merged" workflow in the [project workflows](https://github.com/orgs/consuldemocracy/projects/2/workflows).
+26. When deleting an old column from the Kanban project, make sure to click on "delete all" before deleting the column itself (if you don't, you'll have to manually remove every pull request that was in that column one by one).
