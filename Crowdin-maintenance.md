@@ -85,15 +85,24 @@ do
 done
 ```
 
-## Checking missing translations in Spanish
+## Checking Spanish translations
 
-In this project we maintain translations in two languages: English (:en) and Spanish (:es). However, our existing i18n tests only ensure that no keys are missing in English.
+In this project we maintain translations in two languages: English (:en) and Spanish (:es). However, our existing i18n tests only ensure that no keys are missing or unused in English.
 
-This section helps you verify that no keys are missing in Spanish as well. 
+This section helps you verify the same for Spanish.
 
-To do this run the following task command:
+### Missing keys
+
+To list keys that exist in English but are missing in Spanish, run:
+
 ```bash
 i18n-tasks missing -l es
 ```
 
-This will execute the missing i18n task for the Spanish locale.
+### Unused keys
+
+To list Spanish keys that are defined but not used by the application, run:
+
+```bash
+i18n-tasks unused -l es
+```
